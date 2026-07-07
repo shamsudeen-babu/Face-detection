@@ -36,4 +36,3 @@ pip install opencv-python
 
 ---
 
-## 📂 Project Structure
