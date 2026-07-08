@@ -1,4 +1,4 @@
-# 🎭 Face Recognize
+# 🎭 Face Detection
 
 A beginner-friendly Python project that detects human faces in real-time using a webcam.
 
